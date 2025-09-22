@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relatório de Pesquisa com Usuários</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+      scroll-behavior: smooth; /* Suaviza a rolagem ao clicar no menu */
+    }
+
+    /* Cabeçalho */
+    header {
+      background: linear-gradient(135deg, #2c3e50, #34495e);
+      color: white;
+      text-align: center;
+      padding: 40px 20px 60px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    /* Menu fixo */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: #2c3e50;
+      padding: 12px 0;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #1abc9c;
+    }
+
+    /* Espaço extra para não cobrir o header */
+    .spacer {
+      height: 60px;
+    }
+
+    /* Seções */
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      color: #2c3e50;
+      margin-bottom: 15px;
+      border-bottom: 3px solid #2c3e50;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    .persona {
+      background: #f9fbfc;
+      border-left: 6px solid #2c3e50;
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 8px;
+    }
+
+    .persona h3 {
+      color: #2c3e50;
+      margin-bottom: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    table th, table td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    table th {
+      background: #2c3e50;
+      color: white;
+    }
+
+    table tr:nth-child(even) {
+      background: #f2f4f6;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    footer p {
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Menu fixo -->
+  <nav>
+    <ul>
+      <li><a href="#pesquisa">Pesquisa</a></li>
+      <li><a href="#personas">Personas</a></li>
+      <li><a href="#jornada">Jornada</a></li>
+      <li><a href="#conclusao">Conclusão</a></li>
+    </ul>
+  </nav>
+
+  <!-- Espaçador para não cobrir conteúdo -->
+  <div class="spacer"></div>
+
+  <header>
+    <h1>Relatório de Pesquisa com Usuários</h1>
+    <p>Personas e Jornada do Usuário</p>
+  </header>
+
+  <section id="pesquisa">
+    <h2>1. Pesquisa com Usuários</h2>
+    <p>Foram realizadas entrevistas e/ou questionários para identificar objetivos, dores e expectativas.</p>
+    <ul>
+      <li>Qual é sua principal dificuldade ao usar o produto?</li>
+      <li>O que você espera que ele faça por você?</li>
+      <li>Que tarefas você realiza com mais frequência?</li>
+      <li>Quais recursos seriam indispensáveis?</li>
+      <li>Conte uma experiência frustrante com algo semelhante.</li>
+    </ul>
+    <p><strong>Observação:</strong> recomenda-se entrevistar entre 5 e 10 usuários reais.</p>
+  </section>
+
+  <section id="personas">
+    <h2>2. Personas</h2>
+    <div class="persona">
+      <h3>João – o usuário apressado</h3>
+      <p><strong>Idade:</strong> 32 anos | <strong>Profissão:</strong> Gerente de Projetos</p>
+      <p><strong>Objetivos:</strong> economizar tempo e acessar informações rapidamente.</p>
+      <p><strong>Dores:</strong> interfaces lentas, excesso de informação e dificuldade em encontrar funções.</p>
+    </div>
+    <div class="persona">
+      <h3>Maria – a usuária detalhista</h3>
+      <p><strong>Idade:</strong> 28 anos | <strong>Profissão:</strong> Analista Financeira</p>
+      <p><strong>Objetivos:</strong> relatórios precisos, personalização e controle total.</p>
+      <p><strong>Dores:</strong> falta de personalização, ferramentas complexas e dados inconsistentes.</p>
+    </div>
+  </section>
+
+  <section id="jornada">
+    <h2>3. Mapa de Jornada do Usuário</h2>
+    <table>
+      <tr>
+        <th>Etapa</th>
+        <th>João – Apressado</th>
+        <th>Maria – Detalhista</th>
+      </tr>
+      <tr>
+        <td>Descoberta</td>
+        <td>Busca solução rápida, quer eficiência</td>
+        <td>Pesquisa detalhadamente todas as opções</td>
+      </tr>
+      <tr>
+        <td>Primeira interação</td>
+        <td>Frustração com login ou menus confusos</td>
+        <td>Preocupação com precisão e confiabilidade</td>
+      </tr>
+      <tr>
+        <td>Uso frequente</td>
+        <td>Quer concluir tarefas rapidamente</td>
+        <td>Deseja personalização e controle completo</td>
+      </tr>
+      <tr>
+        <td>Problema</td>
+        <td>Perde tempo com funções complicadas</td>
+        <td>Fica frustrada com informações incorretas</td>
+      </tr>
+      <tr>
+        <td>Solução ideal</td>
+        <td>Interface simplificada, atalhos rápidos</td>
+        <td>Recursos detalhados, relatórios precisos</td>
+      </tr>
+      <tr>
+        <td>Emocional</td>
+        <td>Ansiedade quando se atrasa</td>
+        <td>Confiança quando os dados estão corretos</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="conclusao">
+    <h2>4. Conclusão</h2>
+    <p>O estudo revelou dois perfis distintos: usuários que buscam velocidade e simplicidade (João) e usuários que priorizam precisão e controle (Maria). 
+       O produto ideal deve equilibrar ambas as necessidades, oferecendo uma interface acessível e, ao mesmo tempo, recursos avançados para quem deseja profundidade.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Relatório UX – Desenvolvido para fins acadêmicos</p>
+  </footer>
+</body>
+</html>
